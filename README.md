@@ -20,7 +20,7 @@ license: agpl-3.0
   <img src="https://img.shields.io/badge/License-AGPL--3.0-blue" alt="License">
 </p>
 
-![AgroVision AI home page](screenshots/01-home-desktop.png)
+![AgroVision AI home page](AgroVision-AI/screenshots/01-home-desktop.png)
 
 ## Table of contents
 
@@ -51,20 +51,15 @@ The system combines a previously trained YOLO26n object detector, a React fronte
 
 ## Demonstration video
 
-
 https://github.com/user-attachments/assets/c86f0ffe-1ce7-4ce4-88c2-5185129ead9c
-
-
 
 The 2 minute 32 second demonstration uses actual application footage, including the Windows EXE launch, leaf image selection, YOLO26n inference, healthy and affected leaf detections, Gemini advisory in English and Bangla, retry after an API error, history, analytics and model evaluation.
 
-[![Animated AgroVision AI demonstration preview](demo/preview.gif)](demo/AgroVision_AI_Demo_GitHub.mp4)
+[![Animated AgroVision AI demonstration preview](AgroVision-AI/demo/preview.gif)](AgroVision-AI/demo/AgroVision_AI_Demo_GitHub.mp4)
 
-**[Watch or download the full demonstration (MP4)](demo/AgroVision_AI_Demo_GitHub.mp4)**
+**[Watch or download the full demonstration (MP4)](AgroVision-AI/demo/AgroVision_AI_Demo_GitHub.mp4)**
 
-<!-- INLINE VIDEO: After uploading this README to GitHub, edit the file and drag demo/AgroVision_AI_Demo_GitHub.mp4 into the editor on a separate line immediately below this comment. Keep the generated bare GitHub attachment URL to enable the native player. -->
-
-The animated preview works directly in Markdown; the full MP4 is linked above. A native inline video player can be added using GitHub's attachment uploader (see the instructions supplied with this README).
+The video attachment above is intended for native GitHub playback. If the player does not load, use the MP4 link or animated preview.
 
 ## Features and screenshots
 
@@ -72,13 +67,13 @@ The animated preview works directly in Markdown; the full MP4 is linked above. A
 
 The portable Windows x64 build bundles the frontend, Python runtime, FastAPI service, CPU inference libraries and trained model. Opening `AgroVisionAI.exe` starts the local server and opens the web interface in the default browser. The adjacent `_internal` directory is required.
 
-![Windows executable launch from recorded demo](screenshots/09-windows-launch.jpg)
+![Windows executable launch from recorded demo](AgroVision-AI/screenshots/09-windows-launch.jpg)
 
 ### 2. Intelligent leaf detection
 
 Upload a JPEG, PNG or WebP image, choose a confidence threshold, and run the detector. The application displays bounding boxes, class labels, confidence scores, object count and inference time. It handles multiple detections and reports a zero-detection image as inconclusive rather than healthy.
 
-![Actual detection interface](screenshots/02-detection-desktop.png)
+![Actual detection interface](AgroVision-AI/screenshots/02-detection-desktop.png)
 
 The automated screenshot uses a supplied validation tile with an existing ground-truth annotation; the application renders its own detection overlay. It is a smoke-test example, not independent field validation.
 
@@ -88,18 +83,18 @@ The user's question, selected language and actual stored YOLO findings are sent 
 
 **English response — recorded demonstration**
 
-![English Gemini advisory](screenshots/10-gemini-english.jpg)
+![English Gemini advisory](AgroVision-AI/screenshots/10-gemini-english.jpg)
 
 **Bangla response — recorded demonstration**
 
-![Bangla Gemini advisory](screenshots/11-gemini-bangla.jpg)
+![Bangla Gemini advisory](AgroVision-AI/screenshots/11-gemini-bangla.jpg)
 
 The local automated test suite separately checks missing-key behavior and request contracts using a test transport stub. The recorded demonstration shows the user's live application response; it does not establish independently evaluated agronomic accuracy.
 
 <details>
 <summary>View the unconfigured advisor state</summary>
 
-![Missing Gemini configuration](screenshots/03-advisor-unconfigured.png)
+![Missing Gemini configuration](AgroVision-AI/screenshots/03-advisor-unconfigured.png)
 
 </details>
 
@@ -107,25 +102,25 @@ The local automated test suite separately checks missing-key behavior and reques
 
 Search or filter previous observations, reopen an advisory, download a JSON report, print the visible report as PDF through the browser, or delete an observation. History is isolated by private browser session.
 
-![Detection history](screenshots/04-history-desktop.png)
+![Detection history](AgroVision-AI/screenshots/04-history-desktop.png)
 
 ### 5. Analytics dashboard
 
 Analytics are calculated from saved records, including number of scans, detected objects, condition distribution, mean object confidence and activity by date. These are session statistics, not estimates of orchard disease prevalence.
 
-![Analytics dashboard](screenshots/05-analytics-desktop.png)
+![Analytics dashboard](AgroVision-AI/screenshots/05-analytics-desktop.png)
 
 ### 6. Model performance and documentation
 
 The About page displays original training evidence, verified classes, performance figures and model limitations.
 
-![Model performance page](screenshots/06-model-desktop.png)
+![Model performance page](AgroVision-AI/screenshots/06-model-desktop.png)
 
 ### 7. Responsive mobile interface
 
 <table>
 <tr><th>Mobile home</th><th>Mobile detection</th></tr>
-<tr><td><img src="screenshots/07-home-mobile.png" width="280" alt="Mobile home page"></td><td><img src="screenshots/08-detection-mobile.png" width="280" alt="Mobile detection page"></td></tr>
+<tr><td><img src="AgroVision-AI/screenshots/07-home-mobile.png" width="280" alt="Mobile home page"></td><td><img src="AgroVision-AI/screenshots/08-detection-mobile.png" width="280" alt="Mobile detection page"></td></tr>
 </table>
 
 ## System architecture
@@ -188,17 +183,17 @@ These values match the checkpoint metrics and original training CSV. They are **
 <details>
 <summary>Training curves, confusion matrix and example validation predictions</summary>
 
-![Training curves](evaluation/results.png)
+![Training curves](AgroVision-AI/evaluation/results.png)
 
-![Confusion matrix](evaluation/confusion_matrix.png)
+![Confusion matrix](AgroVision-AI/evaluation/confusion_matrix.png)
 
-![Precision recall curve](evaluation/BoxPR_curve.png)
+![Precision recall curve](AgroVision-AI/evaluation/BoxPR_curve.png)
 
-![Original validation prediction montage](evaluation/val_batch0_pred.jpg)
+![Original validation prediction montage](AgroVision-AI/evaluation/val_batch0_pred.jpg)
 
 </details>
 
-Evidence: [training CSV](evaluation/results.csv), [training summary](evaluation/training_summary.json), [model inspection](evaluation/model_inspection.json), [AI methodology](docs/AI_Methodology.md).
+Evidence: [training CSV](AgroVision-AI/evaluation/results.csv), [training summary](AgroVision-AI/evaluation/training_summary.json), [model inspection](AgroVision-AI/evaluation/model_inspection.json), [AI methodology](AgroVision-AI/docs/AI_Methodology.md).
 
 ## Technology stack
 
@@ -227,7 +222,7 @@ Evidence: [training CSV](evaluation/results.csv), [training summary](evaluation/
 6. Keep the launcher running while using the application. Closing it stops the backend.
 7. For AI advice, use **AI advisor settings** and enter your own Gemini API key privately.
 
-The build is unsigned; do not disable antivirus. See [Windows executable instructions](docs/Windows_Executable.md) for rebuild and verification steps. The portable binary is distributed separately from source.
+The build is unsigned; do not disable antivirus. See [Windows executable instructions](AgroVision-AI/docs/Windows_Executable.md) for rebuild and verification steps. The portable binary is distributed separately from source.
 
 ### Option B — Run from source (Windows PowerShell)
 
@@ -237,14 +232,14 @@ Install [Python 3.12](https://www.python.org/downloads/), [Node.js 22 or newer](
 
 #### Step 2: Clone or extract the repository
 
-Replace `YOUR_GITHUB_USERNAME` with your repository owner's username.
+The GitHub repository contains an inner `AgroVision-AI/` project directory. Run all source setup and testing commands from that inner directory.
 
 ```powershell
-git clone https://github.com/YOUR_GITHUB_USERNAME/AgroVision-AI.git
-cd AgroVision-AI
+git clone https://github.com/farhanferdous10-sys/AgroVision-AI.git
+cd AgroVision-AI/AgroVision-AI
 ```
 
-If you already downloaded the ZIP, extract it and open PowerShell in the folder containing this README instead.
+If you downloaded the repository ZIP, extract it and open PowerShell in the inner `AgroVision-AI/` directory containing `backend/`, `frontend/`, and `Dockerfile`.
 
 #### Step 3: Create the Python environment and install dependencies
 
@@ -255,7 +250,7 @@ python -m venv .venv
 Copy-Item .env.example .env
 ```
 
-For a CPU-only setup, you may install CPU PyTorch wheels before the requirements:
+For a CPU-only setup, you may run the following command before installing `backend\\requirements.txt` in Step 3:
 
 ```powershell
 .\.venv\Scripts\python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
@@ -271,7 +266,7 @@ Keep this terminal open. Visit [health check](http://127.0.0.1:8000/health) and 
 
 #### Step 5: Start the frontend in a second terminal
 
-From the repository root:
+Open a second PowerShell window in the inner `AgroVision-AI/` project directory (the directory containing `backend/` and `frontend/`):
 
 ```powershell
 cd frontend
@@ -286,7 +281,7 @@ Visit **http://127.0.0.1:5173** in your browser. Detection, history and analytic
 
 ### Option C — Linux / macOS source setup
 
-From the repository root:
+From the inner `AgroVision-AI/` project directory (the directory containing `backend/` and `frontend/`):
 
 ```bash
 python3.12 -m venv .venv
@@ -295,7 +290,7 @@ cp .env.example .env
 .venv/bin/python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
 
-In a second terminal:
+In a second terminal, first enter the inner project directory:
 
 ```bash
 cd frontend
@@ -304,7 +299,7 @@ cp .env.example .env
 npm run dev
 ```
 
-Platform-specific dependencies may differ. See [installation guide](docs/Installation.md).
+Platform-specific dependencies may differ. See [installation guide](AgroVision-AI/docs/Installation.md).
 
 ## Gemini API setup
 
@@ -349,13 +344,13 @@ SQLite is used by default. The backend creates the local database automatically.
 ### Optional Supabase PostgreSQL
 
 1. Create a Supabase project.
-2. Run [database/schema.sql](database/schema.sql) once in its SQL Editor.
+2. Run [database/schema.sql](AgroVision-AI/database/schema.sql) once in its SQL Editor.
 3. Set a private password for the dedicated `agrovision_app` role using the documented SQL example.
 4. Obtain the session-pooler database connection URL, using the dedicated role and SSL.
 5. Save it as the backend-only `DATABASE_URL`; restart the backend and verify `/health`.
 6. Check session isolation and row-level security before real use.
 
-Follow the complete [database and security guide](docs/Database_and_Security.md). Hosted PostgreSQL acceptance testing is still required.
+Follow the complete [database and security guide](AgroVision-AI/docs/Database_and_Security.md). Hosted PostgreSQL acceptance testing is still required.
 
 ### REST endpoints
 
@@ -374,11 +369,11 @@ Follow the complete [database and security guide](docs/Database_and_Security.md)
 | GET | `/analytics` | Calculate session analytics |
 | GET | `/evaluation/{file}` | Retrieve original evaluation figure |
 
-Protected routes require a bearer session token. See [API documentation](docs/API_Documentation.md) for request contracts, status codes and rate limits.
+Protected routes require a bearer session token. See [API documentation](AgroVision-AI/docs/API_Documentation.md) for request contracts, status codes and rate limits.
 
 ## Deployment
 
-The repository includes Docker and Vercel configuration. **Public deployment is not verified or claimed here.** Resolve dataset and weight redistribution rights before publishing artifacts.
+The inner project directory includes Docker and Vercel configuration. **Public deployment is not verified or claimed here.** Resolve dataset and weight redistribution rights before publishing artifacts.
 
 | Component | Intended hosting |
 |---|---|
@@ -387,16 +382,16 @@ The repository includes Docker and Vercel configuration. **Public deployment is 
 | Persistent database | Supabase PostgreSQL |
 | Source repository | GitHub |
 
-1. Create a GitHub repository and upload the source contents (not just the ZIP). Review `.gitignore` and publication permissions.
+1. The [GitHub source repository](https://github.com/farhanferdous10-sys/AgroVision-AI) is public. Its application source is in the inner `AgroVision-AI/` directory. Review `.gitignore` and publication permissions before deploying.
 2. Provision Supabase as described above.
-3. Create a Hugging Face Docker Space on CPU Basic. Push source including the Dockerfile, trained weights and required evaluation assets. Retain the YAML metadata at the top of this README.
+3. Create a Hugging Face Docker Space on CPU Basic. Upload the contents of the inner `AgroVision-AI/` project directory to the Space root (not the enclosing folder), including the Dockerfile, trained weights and required evaluation assets. Retain the Space-compatible README YAML metadata.
 4. Add `DATABASE_URL` and `GEMINI_API_KEY` as Space secrets; configure `GEMINI_MODEL` and `CORS_ORIGINS` as appropriate.
 5. After a successful build, open the direct Space URL ending in `.hf.space` and verify `/health`.
-6. Import the GitHub repository into Vercel. Set root directory `frontend`, framework Vite, build command `npm run build`, output `dist`, and `VITE_API_URL` to the direct backend HTTPS origin.
+6. Import the GitHub repository into Vercel. Set root directory `AgroVision-AI/frontend`, framework Vite, build command `npm run build`, output `dist`, and `VITE_API_URL` to the direct backend HTTPS origin.
 7. Update the backend `CORS_ORIGINS` to the actual Vercel production origin, restart the Space, and test the application end-to-end.
 8. Add the actual live URL to the repository and capstone submission after verification.
 
-Provider quotas may change; free hosting is a target, not a guarantee. See [deployment guide](docs/Deployment.md) for detailed acceptance steps and [GitHub upload guide](docs/GitHub_Upload.md).
+Provider quotas may change; free hosting is a target, not a guarantee. See [deployment guide](AgroVision-AI/docs/Deployment.md) for detailed acceptance steps and [GitHub upload guide](AgroVision-AI/docs/GitHub_Upload.md).
 
 ## Testing
 
@@ -412,7 +407,7 @@ The original project records the following executed local checks:
 
 The API suite uses actual model inference and temporary SQLite. It includes owner isolation, report deletion, invalid images, multiple detections and inconclusive results. Automated Gemini contract tests use a stub; hosted services and clean-machine compatibility require additional testing.
 
-Run the checks from the repository root:
+Run the checks from the inner `AgroVision-AI/` project directory:
 
 ```powershell
 .\.venv\Scripts\python -m pip install -r tests\requirements.txt
@@ -423,44 +418,46 @@ npm test
 npm run build
 ```
 
-With both development servers running and Playwright's browser installed, run `node browser-check.mjs` from `frontend/` to reproduce the browser checks. See [testing and validation](docs/Testing_and_Validation.md) and [test evidence](evaluation/pytest-results.xml).
+With both development servers running and Playwright's browser installed, run `node browser-check.mjs` from `frontend/` to reproduce the browser checks. See [testing and validation](AgroVision-AI/docs/Testing_and_Validation.md) and [test evidence](AgroVision-AI/evaluation/pytest-results.xml).
 
 ## Repository structure
 
 ```text
-AgroVision-AI/
-├── backend/             # FastAPI, detector, Gemini advisor, persistence
-├── frontend/            # React/TypeScript/Vite application
-├── models/              # best.pt and best.torchscript
-├── database/            # PostgreSQL schema and policies
-├── evaluation/          # Original training evidence and recorded tests
-├── desktop/             # Windows launcher and packaging configuration
-├── screenshots/         # Actual app captures and demo stills
-├── demo/                # Animated preview and compressed demonstration MP4
-├── docs/                # Academic reports and technical guides
-├── scripts/             # Inspection, report and packaging utilities
-├── tests/               # Backend tests
-├── Dockerfile
-├── .env.example
-├── .gitignore
-├── LICENSE
-└── README.md
+AgroVision-AI/                # GitHub repository root
+├── README.md                 # This documentation
+└── AgroVision-AI/            # Application project root
+    ├── backend/              # FastAPI, detector, Gemini advisor, persistence
+    ├── frontend/             # React/TypeScript/Vite application
+    ├── models/               # best.pt and best.torchscript
+    ├── database/             # PostgreSQL schema and policies
+    ├── evaluation/           # Original training evidence and recorded tests
+    ├── desktop/              # Windows launcher and packaging configuration
+    ├── screenshots/          # Actual app captures and demo stills
+    ├── demo/                 # Animated preview and demonstration MP4
+    ├── docs/                 # Academic reports and technical guides
+    ├── scripts/              # Inspection, report and packaging utilities
+    ├── tests/                # Backend tests
+    ├── Dockerfile
+    ├── .env.example
+    ├── .gitignore
+    ├── LICENSE
+    └── README.md             # Original project / Space documentation
 ```
 
 ## Capstone deliverables
 
 | Requirement | Supporting artifact |
 |---|---|
-| Project proposal (1–2 pages) | [Project proposal PDF](docs/Project_Proposal.pdf) |
-| Frontend and backend | [frontend](frontend/) / [backend](backend/) |
-| AI model and methodology | [models](models/) / [AI methodology](docs/AI_Methodology.md) |
-| Documentation and screenshots | This README, [user guide](docs/User_Guide.md), [screenshots](screenshots/) |
-| Final report (3–5 pages) | [Final report PDF](docs/Final_Report.pdf) |
-| Demonstration | [Demo video](demo/AgroVision_AI_Demo_GitHub.mp4) |
-| Git/GitHub | Publish source and retain authentic commit history |
+| Project proposal (1–2 pages) | [Project proposal PDF](AgroVision-AI/docs/Project_Proposal.pdf) |
+| Frontend and backend | [frontend](AgroVision-AI/frontend/) / [backend](AgroVision-AI/backend/) |
+| AI model and methodology | [models](AgroVision-AI/models/) / [AI methodology](AgroVision-AI/docs/AI_Methodology.md) |
+| Documentation and screenshots | This README, [user guide](AgroVision-AI/docs/User_Guide.md), [screenshots](AgroVision-AI/screenshots/) |
+| Final report (3–5 pages) | [Final report PDF](AgroVision-AI/docs/Final_Report.pdf) |
+| Demonstration | [Demo video](AgroVision-AI/demo/AgroVision_AI_Demo_GitHub.mp4) |
+| Git/GitHub | [Public source repository](https://github.com/farhanferdous10-sys/AgroVision-AI) and authentic commit history |
 | Public deployment | Configuration included; live URL and external acceptance pending |
 
-See the [requirements matrix](docs/Requirements_Matrix.md) for rubric mapping.
+See the [requirements matrix](AgroVision-AI/docs/Requirements_Matrix.md) for rubric mapping.
 
 ## Troubleshooting
 
@@ -474,7 +471,7 @@ See the [requirements matrix](docs/Requirements_Matrix.md) for rubric mapping.
 | EXE does not launch | Extract complete Windows build with `_internal`, check launcher logs |
 | Hosted app takes time to respond | Free Space cold start; check build/runtime logs and health |
 
-More: [troubleshooting guide](docs/Troubleshooting.md).
+More: [troubleshooting guide](AgroVision-AI/docs/Troubleshooting.md).
 
 ## Limitations and license
 
@@ -483,7 +480,7 @@ More: [troubleshooting guide](docs/Troubleshooting.md).
 - Gemini guidance is informational and may contain errors. The recorded demo is not a controlled agronomic evaluation.
 - Public hosting, hosted database persistence and live-service acceptance require operator configuration. D-RISE is not implemented.
 - No private API key or database credential belongs in a public repository.
-- Application source is licensed under [AGPL-3.0-only](LICENSE). Model and dataset redistribution permissions must be confirmed independently; the supplied training archive did not document those rights. See [license and provenance notes](docs/Licenses.md).
+- Application source is licensed under [AGPL-3.0-only](AgroVision-AI/LICENSE). Model and dataset redistribution permissions must be confirmed independently; the supplied training archive did not document those rights. See [license and provenance notes](AgroVision-AI/docs/Licenses.md).
 
 ---
 
