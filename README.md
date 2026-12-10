@@ -51,6 +51,11 @@ The system combines a previously trained YOLO26n object detector, a React fronte
 
 ## Demonstration video
 
+
+https://github.com/user-attachments/assets/c86f0ffe-1ce7-4ce4-88c2-5185129ead9c
+
+
+
 The 2 minute 32 second demonstration uses actual application footage, including the Windows EXE launch, leaf image selection, YOLO26n inference, healthy and affected leaf detections, Gemini advisory in English and Bangla, retry after an API error, history, analytics and model evaluation.
 
 [![Animated AgroVision AI demonstration preview](demo/preview.gif)](demo/AgroVision_AI_Demo_GitHub.mp4)
