@@ -1,0 +1,33 @@
+{
+  "description": "Ultralytics YOLO26n model trained on /content/Lychee-Disease-Detection-2/data.yaml",
+  "author": "Ultralytics",
+  "date": "2026-06-04T20:06:47.827887",
+  "version": "8.4.60",
+  "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+  "docs": "https://docs.ultralytics.com",
+  "stride": 32,
+  "task": "detect",
+  "batch": 1,
+  "imgsz": [
+    640,
+    640
+  ],
+  "names": {
+    "0": "lychee Curl_Leaf",
+    "1": "lychee Deficiency_Leaf",
+    "2": "lychee Felt_Leaf",
+    "3": "lychee Fungal_Leaf_Spot",
+    "4": "lychee Healthy_Leaf",
+    "5": "lychee Leaf_Blight",
+    "6": "lychee Leaf_Gall"
+  },
+  "args": {
+    "batch": 1,
+    "half": false,
+    "optimize": false,
+    "dynamic": false,
+    "nms": false
+  },
+  "channels": 3,
+  "end2end": true
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "frozen": true,
+  "checks": [
+    "Bundled frontend served",
+    "Bundled model loaded; seven classes verified",
+    "Real bundled YOLO inference produced leaf-gall detection",
+    "Desktop SQLite history, analytics and report work",
+    "Deletion and corrupt-image error handling work",
+    "Blank image remains inconclusive",
+    "Untrusted Host header blocked"
+  ],
+  "inference_ms": 66.74,
+  "environment": "Windows x64; PATH restricted to Windows directories; packaged Python and model",
+  "packaging_fix": "Explicitly included torchvision _C_stable/image_stable native extensions and dependent DLLs missed by the default hook.",
+  "limitations": [
+    "Not tested on a separate clean Windows installation",
+    "Unsigned executable",
+    "Live Gemini not tested"
+  ],
+  "launcher": {
+    "ready": true,
+    "window": "AgroVision AI",
+    "open_button": "normal",
+    "settings_button": "normal"
+  },
+  "launcher_exit_code": 0
+}

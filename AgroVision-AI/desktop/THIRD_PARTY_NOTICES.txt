@@ -1,0 +1,65 @@
+AgroVision AI Windows - bundled dependency notices
+
+Application source: AGPL-3.0-only. See included LICENSE and source archive.
+Dependency license declarations from installed package metadata follow.
+Upstream package source is available from the listed project/package URLs.
+
+ultralytics 8.4.60
+License: AGPL-3.0
+Package: https://pypi.org/project/ultralytics/8.4.60/
+
+torch 2.15.0
+License: Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib
+Package: https://pypi.org/project/torch/2.15.0/
+
+torchvision 0.29.2
+License: BSD
+Package: https://pypi.org/project/torchvision/0.29.2/
+
+fastapi 0.166.0
+License: MIT
+Package: https://pypi.org/project/fastapi/0.166.0/
+
+starlette 1.10.0
+License: BSD-3-Clause
+Package: https://pypi.org/project/starlette/1.10.0/
+
+uvicorn 0.56.0
+License: BSD-3-Clause
+Package: https://pypi.org/project/uvicorn/0.56.0/
+
+numpy 2.5.5
+License: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+Package: https://pypi.org/project/numpy/2.5.5/
+
+opencv-python 5.1.0.95
+License: Apache 2.0
+Package: https://pypi.org/project/opencv-python/5.1.0.95/
+
+pillow 13.0.0
+License: MIT-CMU
+Package: https://pypi.org/project/pillow/13.0.0/
+
+sqlalchemy 2.1.10
+License: MIT
+Package: https://pypi.org/project/sqlalchemy/2.1.10/
+
+httpx 0.29.0
+License: BSD-3-Clause
+Package: https://pypi.org/project/httpx/0.29.0/
+
+pydantic 2.14.4
+License: MIT
+Package: https://pypi.org/project/pydantic/2.14.4/
+
+pydantic-settings 2.16.4
+License: MIT
+Package: https://pypi.org/project/pydantic-settings/2.16.4/
+
+python-multipart 0.0.34
+License: Apache-2.0
+Package: https://pypi.org/project/python-multipart/0.0.34/
+
+pyinstaller 6.22.3
+License: GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)
+Package: https://pypi.org/project/pyinstaller/6.22.3/

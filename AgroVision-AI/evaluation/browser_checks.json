@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "name": "Real upload produced bounding boxes",
+      "passed": true
+    },
+    {
+      "name": "Missing Gemini configuration is shown honestly",
+      "passed": true
+    },
+    {
+      "name": "Saved report reopens",
+      "passed": true
+    },
+    {
+      "name": "Report download has JSON filename",
+      "passed": true
+    },
+    {
+      "name": "History search filters stored results",
+      "passed": true
+    },
+    {
+      "name": "Analytics has actual condition bars",
+      "passed": true
+    },
+    {
+      "name": "Mobile overview fits viewport",
+      "passed": true
+    },
+    {
+      "name": "Mobile navigation reaches detection",
+      "passed": true
+    },
+    {
+      "name": "Mobile detection fits viewport",
+      "passed": true
+    },
+    {
+      "name": "Delete removes the saved scan",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "notes": "Local Chromium, real model inference using supplied annotated validation montage. No live Gemini, hosted DB or physical camera tested."
+}

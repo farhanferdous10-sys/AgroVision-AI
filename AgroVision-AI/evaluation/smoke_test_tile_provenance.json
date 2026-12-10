@@ -1,0 +1,7 @@
+{
+  "source": "val_batch0_labels.jpg",
+  "crop_xyxy": [0, 0, 480, 480],
+  "output": "smoke_test_tile.jpg",
+  "purpose": "Functional smoke-test fixture at a useful leaf scale, retaining original ground-truth annotation. Not a new raw field image or independent accuracy evaluation.",
+  "observation": "The full 1920x1920 annotated 16-tile montage produced no detections at the default 640 inference size. The first tile produced a leaf-gall detection. Both outcomes are recorded, and no validation accuracy was recomputed."
+}

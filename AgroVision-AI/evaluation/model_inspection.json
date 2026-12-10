@@ -1,0 +1,41 @@
+{
+  "class_names": {
+    "0": "lychee Curl_Leaf",
+    "1": "lychee Deficiency_Leaf",
+    "2": "lychee Felt_Leaf",
+    "3": "lychee Fungal_Leaf_Spot",
+    "4": "lychee Healthy_Leaf",
+    "5": "lychee Leaf_Blight",
+    "6": "lychee Leaf_Gall"
+  },
+  "architecture": "yolo26n.yaml",
+  "parameter_count": 2506530,
+  "checkpoint_epoch": -1,
+  "checkpoint_date": "2026-06-04T19:59:13.714724",
+  "checkpoint_version": "8.4.60",
+  "checkpoint_train_metrics": {
+    "metrics/precision(B)": 0.96161,
+    "metrics/recall(B)": 0.97663,
+    "metrics/mAP50(B)": 0.99126,
+    "metrics/mAP50-95(B)": 0.65741,
+    "val/box_loss": 1.23308,
+    "val/cls_loss": 0.34638,
+    "val/dfl_loss": 0.03897,
+    "fitness": 0.65741
+  },
+  "weights_sha256": "8660e699c139e29b709da24dfd7641fa8b86187cb18b5629288c7fec5d6d2c63",
+  "load_ms": 94.61,
+  "timing_sample": "first 480x480 annotated tile of supplied val_batch0_labels.jpg; not independent test data",
+  "warm_runs_ms": [
+    89.02,
+    68.9,
+    67.62,
+    73.49,
+    74.07
+  ],
+  "median_warm_ms": 73.49,
+  "process_rss_mb": 400.8,
+  "torch_threads": 2,
+  "device": "cpu",
+  "objects_in_smoke_test": 1
+}

@@ -1,0 +1,39 @@
+{
+  "completed_epochs": 107,
+  "configured_epochs": 120,
+  "best_csv_epoch_by_map5095": {
+    "epoch": 87.0,
+    "time": 1877.76,
+    "train/box_loss": 0.70418,
+    "train/cls_loss": 0.21984,
+    "train/dfl_loss": 0.02121,
+    "metrics/precision(B)": 0.96161,
+    "metrics/recall(B)": 0.97663,
+    "metrics/mAP50(B)": 0.99126,
+    "metrics/mAP50-95(B)": 0.65741,
+    "val/box_loss": 1.23308,
+    "val/cls_loss": 0.34638,
+    "val/dfl_loss": 0.03897,
+    "lr/pg0": 0.000175879,
+    "lr/pg1": 0.000175879,
+    "lr/pg2": 0.000175879
+  },
+  "last_csv_epoch": {
+    "epoch": 107.0,
+    "time": 2306.53,
+    "train/box_loss": 0.60737,
+    "train/cls_loss": 0.20025,
+    "train/dfl_loss": 0.01813,
+    "metrics/precision(B)": 0.9808,
+    "metrics/recall(B)": 0.9927,
+    "metrics/mAP50(B)": 0.99417,
+    "metrics/mAP50-95(B)": 0.65088,
+    "val/box_loss": 1.25176,
+    "val/cls_loss": 0.33749,
+    "val/dfl_loss": 0.03959,
+    "lr/pg0": 3.89758e-05,
+    "lr/pg1": 3.89758e-05,
+    "lr/pg2": 3.89758e-05
+  },
+  "metric_provenance": "train/results.csv; maximum recorded validation mAP50-95, not an independent test set"
+}
